@@ -1,0 +1,196 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        font-family:outfit,Arial;
+      }
+      .container{
+        background-image: url(Images/Background_decor.svg);
+        background-color: #F3F4F6;
+        background-repeat:no-repeat;
+        border-radius:30px;
+        padding:0;
+        margin:75px 75px;
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr ;
+        grid-template-areas:"header header account-1 account-2"
+        "all-members account-3 account-4 account-5" ;
+       overflow: hidden;
+        
+      }
+      .header{
+        grid-column:1/3 ;
+        grid-row: 1/2 ;
+        margin-top:40px;
+
+      }
+      .sub-title{
+        font-size:16px;
+        font-weight:500;
+        color:#263FA9;
+        margin-left:40px;
+      }
+      .title{
+        font-size:40px;
+        font-weight:600;
+        margin-top:20px;
+        margin-left:40px;
+      }
+      .discription{
+        color:#394150;
+        font-size:16px;
+        font-weight:400;
+        margin-top:15px;
+        margin-left:40px;
+        margin-right:40px;
+        width:470px;
+      }
+      .background-1{
+        background-color:#C1B6F8;
+        position:relative;
+        grid-column: 3/4;
+        grid-row: 1/2;
+      }
+      .background-2{
+        background-color:#EDACD2;
+        position:relative;
+        grid-column: 4/5;
+        grid-row: 1/2;
+      }
+      .background-3{
+        background-color:#9DC4F8;
+        position:relative;
+        grid-column: 2/3;
+        grid-row: 2/3;
+      }
+      .background-4{
+        background-color:#F8D8B0;
+        position:relative;
+        grid-column: 3/4;
+        grid-row: 2/3;
+      }
+      .background-5{
+        background-color:#86E7D4;
+        position:relative;
+        grid-column: 4/5;
+        grid-row: 2/3;
+      } 
+
+      @media(min-width:640px) and (max-width:1024px){
+        .container{
+        margin:40px;
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr  ;
+        grid-template-areas:"header header header" 
+        "account-1 account-2 account-3"
+        "all-members account-4 account-5" ;
+        
+       }
+        .header{
+        grid-area:header;
+        margin-top:40px;
+        margin-bottom:40px;
+       }
+
+      .background-3{
+        grid-area:account-3;
+      }
+      .all-members{
+        position:relative;
+        padding: 30px; 
+        grid-area:all-members;
+      }
+
+      .background-4{
+        grid-area:account-4;
+      }
+      
+      }
+
+      @media(max-width:640px){
+        .container{
+        margin:25px;
+        display:grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:"header" 
+        "account-1" "account-2" "account-3"
+         "account-4" "account-5" "all-members";
+        }
+        .header{
+        grid-column:1/2 ;
+        grid-row: 1/2 ;
+        margin-top:40px;
+        margin-bottom:40px;
+       }
+        .discription{
+        width:450px;
+        width:80%;
+        margin-right:40px;
+
+      }
+         .all-members{
+        padding: 30px; 
+        grid-area:all-members;
+        height:300px;
+        
+      }
+     
+      }
+
+      .account-picture{
+        width:100%;
+        height:100%;
+        margin:0;
+      }
+      .all-members{
+        display: flex;
+        align-items: flex-end; 
+        justify-content: flex-start; 
+        padding: 40px; 
+        color:#394150;
+        font-size:16px;
+        font-weight:500;
+        width:100%;
+        height:100%;
+        grid-area:all-members;
+
+      }
+      .account-1, .account-2, .account-3, .account-4, .account-5{
+       padding:0;
+       width:100%;
+       height:100%;
+       inset: 0; 
+       
+      }
+      .info-container{
+       position: absolute;
+       left: 0; right: 0; bottom: 0;
+       height: 55%;
+       background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.8) 100%);
+       display: flex;
+       flex-direction: column;
+       justify-content: flex-end;
+       padding: 16px 20px; 
+      }
+
+      .person-name, .person-job{
+      
+        color:#FFFEFE;
+        position:absolute;
+      }
+      .person-name{
+        font-size:20px;
+        font-weight:600;
+        bottom:45px;
+        left:20px;
+      }
+      .person-job{
+        font-size:16px;
+        font-weight:400;
+        bottom:20px;
+        left:20px;
+      }   
